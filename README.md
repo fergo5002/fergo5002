@@ -13,7 +13,7 @@ That's my website booting up, take a look if you'd like [Go and turn it on](http
 - [**design-director**](https://github.com/fergo5002/design-director): my design workflow for coding agents, because I got sick of everything coming out looking like AI slop. About 900 checked design sources, a taste ledger that remembers what you liked, and a linter for the AI-looking stuff.
 - [**voicesmith**](https://github.com/fergo5002/voicesmith): clone a voice on your own laptop, with the owner's permission, and let your AI agent talk in it. Everything it makes is watermarked.
 - [**Cinematic Film Kit**](https://github.com/fergo5002/cinematic-film-kit): short films made entirely in code. A coding agent does the editing, and the picture and sound get checked before you watch.
-- [**Resource Queue**](https://github.com/fergo5002/resource-queue): for when you've three agents, a dev server and a test suite going and the laptop starts making a noise. It learns what each job costs and only runs together what fits.
+- [**Resource Queue**](https://github.com/fergo5002/resource-queue): for when you've three agents, a dev server and a test suite going and your laptop is crying. It learns what each job costs and only runs together what fits.
 - [**FergusOS**](https://github.com/fergo5002/fergus-portfolio): the site above. A CRT, a few useful little tools and whatnot, and three arcade games.
 - [**Remand**](https://github.com/georgelevins/Nybblers): a hackathon build with a great team. It dug signal for startups out of Reddit conversations.
 
