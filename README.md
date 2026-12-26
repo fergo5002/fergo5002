@@ -2,7 +2,7 @@
 
 ## Hi, I'm Fergus
 
-I am a builder based in Dublin.
+based in Dublin.
 
 That's my website above, it describes me better: [Go and turn it on](https://fergusoreilly.dev)
 
